@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 const plates = [
-  { name: "크림", src: "/product/plate-cream.jpg" },
-  { name: "피스타치오", src: "/product/plate-pistachio-v2.jpg" },
+  { name: "크림", src: "/product/plate-cream-shallow.jpg" },
+  { name: "피스타치오", src: "/product/plate-pistachio-shallow.jpg" },
 ];
 
 export default function Page() {
