@@ -13,7 +13,20 @@ body {
   font-size: 15px;
 }
 
-a:hover {
+/* 화면 하나를 채우는 구역. 스크롤이 구역 첫머리 근처에서 멈추면 자리를 맞춘다. */
+html {
+  scroll-snap-type: y proximity;
+}
+
+.screen {
+  min-height: 100svh;
+  scroll-snap-align: start;
+}
+
+.instagram {
+  display: inline-block;
+  padding-block: 8px;
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 5px;
 }
