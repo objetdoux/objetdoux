@@ -30,3 +30,11 @@ html {
   text-decoration: underline;
   text-underline-offset: 5px;
 }
+
+/* 사각형 이미지에서 접시만 동그랗게 남긴다. */
+.plate {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 10px 22px -8px rgb(74 72 68 / 0.35);
+}
