@@ -69,8 +69,6 @@ export default function Page() {
               <dd>두 가지로 준비하고 있어요</dd>
               <dt>세척과 사용</dt>
               <dd>식기세척기와 전자레인지에 쓸 수 있게 만들고 있어요</dd>
-              <dt>가격</dt>
-              <dd>아직 정하지 않았어요</dd>
             </dl>
             {STORE_URL ? (
               <a className="buy" href={STORE_URL}>
@@ -87,13 +85,11 @@ export default function Page() {
 
         <section className="story" id="story">
           <h2>
-            매일 손이 가는,
-            <br />
-            부드러운 물건.
+            이름은 부드러운 물건이라는 뜻이에요.
           </h2>
           <p>
-            오브제두는 프랑스어 objet(물건)와 doux(부드러운)에서 온 이름이에요. 찬장 안쪽에 아껴
-            두는 그릇보다, 아침마다 꺼내 쓰는 그릇을 만들고 싶어요.
+            프랑스어 objet(물건)와 doux(부드러운)를 붙여 오브제두라고 지었어요. 아침마다 꺼내 쓰는
+            그릇을 만들고 싶어요.
           </p>
         </section>
       </main>

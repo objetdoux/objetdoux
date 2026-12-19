@@ -16,19 +16,15 @@ export function PlateDrawing() {
   return (
     <svg
       className="drawing"
-      viewBox="0 0 560 560"
+      viewBox="90 10 380 500"
       role="img"
-      aria-label="접시를 위와 옆에서 본 도면. 지름은 아직 정하지 않았어요."
+      aria-label="접시를 위와 옆에서 본 도면"
     >
       <circle cx="280" cy="200" r="180" />
       <circle cx="280" cy="200" r="172" />
       <path d={scales} />
       <path d="M100 440C130 492 180 500 210 500H350C380 500 430 492 460 440M107 440C136 484 182 491 212 491H348C378 491 424 484 453 440M100 440q3-5 7 0M460 440q-3-5-7 0" />
       <path d={`M176 491${"q4-8 8 0".repeat(26)}`} />
-      <path d="M100 530H460M100 522V538M460 522V538" />
-      <text x="280" y="556" textAnchor="middle">
-        지름 미정
-      </text>
     </svg>
   );
 }
