@@ -57,7 +57,7 @@ export default function Page() {
               첫 번째 오브제는 판 콘 토마테 접시예요. 가운데 돌기에 토마토를 갈고, 구운 빵을 올려
               그대로 식탁에 내요.
             </p>
-            <p className="mt-3">두 가지 색과 두 가지 크기로 준비하고 있어요.</p>
+            <p className="mt-3">지름 16cm, 크림과 피스타치오 두 가지 색으로 준비하고 있어요.</p>
             <a href="https://www.instagram.com/objetdoux" className="instagram mt-5">
               인스타그램 @objetdoux
             </a>
