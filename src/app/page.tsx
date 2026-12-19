@@ -1,8 +1,9 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Page() {
   return (
-    <main className="flex min-h-svh flex-col items-center justify-center px-6 text-center">
+    <main className="relative flex min-h-svh flex-col items-center justify-center px-6 text-center">
       <h1>
         <Image
           src="/brand/objetdoux-wordmark-fraunces-soft.png"
@@ -14,7 +15,12 @@ export default function Page() {
           className="h-auto w-80"
         />
       </h1>
-      <p className="text-balance">토마토를 갈아 바로 먹는 도자기 접시를 만들고 있어요.</p>
+      <p lang="fr" className="signature">
+        des objets doux, des jours heureux
+      </p>
+      <Link href="/about" className="absolute bottom-10 p-3">
+        소개
+      </Link>
     </main>
   );
 }
